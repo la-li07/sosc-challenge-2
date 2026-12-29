@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PR Ready - Pull Request Checklist</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>PR Ready</h1>
+        <p>Your checklist for a successful first pull request!</p>
+    </header>
+
+    <main>
+
+        <!-- Progress Section -->
+        <section class="progress">
+            <h2>Your Progress</h2>
+
+            <div class="progress-bar-container">
+                <div id="progress-track">
+                    <div id="progress-bar"></div>
+                </div>
+                <span id="progress-value">0 / 7</span>
+            </div>
+        </section>
+
+        <!-- Checklist Section -->
+        <section class="checklist">
+            <h2>Pull Request Checklist</h2>
+
+            <div class="checklist-items">
+
+                <div class="checklist-item">
+                    <input type="checkbox" id="task1">
+                    <label for="task1">Read CONTRIBUTING.md</label>
+                    <p>Understand the project's contribution guidelines before making changes.</p>
+                </div>
+
+                <div class="checklist-item">
+                    <input type="checkbox" id="task2">
+                    <label for="task2">Create a Branch</label>
+                    <p>Create a separate branch for your work instead of using the main branch.</p>
+                </div>
+
+                <div class="checklist-item">
+                    <input type="checkbox" id="task3">
+                    <label for="task3">Make Code Changes</label>
+                    <p>Make the required changes while following the project's coding standards.</p>
+                </div>
+
+                <div class="checklist-item">
+                    <input type="checkbox" id="task4">
+                    <label for="task4">Test Your Changes</label>
+                    <p>Run the code and check that your changes work correctly.</p>
+                </div>
+
+                <div class="checklist-item">
+                    <input type="checkbox" id="task5">
+                    <label for="task5">Check Unnecessary Files</label>
+                    <p>Remove unnecessary files and make sure no passwords or API keys are included.</p>
+                </div>
+
+                <div class="checklist-item">
+                    <input type="checkbox" id="task6">
+                    <label for="task6">Write a Clear Commit Message</label>
+                    <p>Describe your changes using a short and meaningful commit message.</p>
+                </div>
+
+                <div class="checklist-item">
+                    <input type="checkbox" id="task7">
+                    <label for="task7">Prepare Your PR Description</label>
+                    <p>Explain what you changed and why in your pull request description.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Readiness Summary -->
+        <section class="readiness-summary">
+            <p id="readiness-summary-text">
+                Your PR is not ready yet. Keep going!
+            </p>
+        </section>
+
+        <!-- Reset Button -->
+        <button id="reset-button" class="reset-button">Reset</button>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
