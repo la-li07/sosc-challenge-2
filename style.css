@@ -135,3 +135,53 @@ main {
         padding: 1rem;
     }
 }
+
+/* AI PR Readiness Advisor */
+.ai-advisor {
+    background-color: #ffffff;
+    padding: 25px;
+    margin-top: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+.ai-advisor h2 {
+    color: #333;
+    margin-bottom: 12px;
+}
+
+.ai-advisor p {
+    color: #555;
+    margin-bottom: 18px;
+}
+
+#ai-advice-button {
+    background-color: #4b6cb7;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#ai-advice-button:hover {
+    background-color: #354f91;
+}
+
+#ai-advice-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+#ai-advice-result {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #f4f4f9;
+    border-radius: 8px;
+    color: #333;
+    line-height: 1.6;
+    text-align: left;
+    white-space: pre-wrap;
+}

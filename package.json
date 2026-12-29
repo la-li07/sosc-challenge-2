@@ -1,0 +1,25 @@
+{
+  "name": "sosc-challenge-2",
+  "version": "1.0.0",
+  "description": "Beginners contributing to open-source projects may feel confused about the steps involved in creating their first pull request. They may forget important tasks such as reading contribution guidelines, creating a separate branch, testing changes, or writing a clear pull request description.",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/la-li07/sosc-challenge-2.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/la-li07/sosc-challenge-2/issues"
+  },
+  "homepage": "https://github.com/la-li07/sosc-challenge-2#readme",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0"
+  }
+}
